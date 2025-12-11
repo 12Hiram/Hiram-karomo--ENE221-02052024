@@ -1,0 +1,6 @@
+PS C:\Users\marko\OneDrive\Desktop\g5>  & 'C:\Program Files\Java\jre1.8.0_471\bin\java.exe' '-cp' 'C:\Users\marko\AppData\Roaming\Code\User\workspaceStorage\72a0d79b1ebea1acfd9cc6dec1062e30\redhat.java\jdt_ws\g5_511e40\bin' 'TelecomSimulation' 
+[EdgeRouter Edge1] Forwarded packet 401 with QoS rules
+[EdgeRouter Edge1] Dropped packet 402 due to size limit
+[CoreRouter Core1] Forwarded packet 401 with optimized path
+Host/Destination queue length: 1
+PS C:\Users\marko\OneDrive\Desktop\g5> 
